@@ -1,447 +1,53 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Vishram Spices (India) Pvt. Ltd. — Wholesale Food &amp; Spice Supplier, Mumbai</title>
-<meta name="description" content="Vishram Spices (India) Pvt. Ltd. — supplying professional kitchens since 1972. Wholesale spices, masalas, dry fruits and kitchen essentials: 300+ products across 16 categories for hotels, restaurants, caterers & canteens.">
-<meta property="og:title" content="Vishram Spices (India) Pvt. Ltd.">
-<meta property="og:description" content="Supplying professional kitchens since 1972. 300+ products across 16 categories.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://vishramspices.com/">
-<link rel="canonical" href="https://vishramspices.com/">
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manufacturer Details · Vishram Spices</title>
+<!-- Hidden page: opened only by the QR on the pack. Not linked anywhere on
+     the site, not in sitemap.xml, and kept out of search results. -->
+<meta name="robots" content="noindex, nofollow, noarchive">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{
-  --maroon:#6B0F0F;
-  --maroon-deep:#570C0C;
-  --amber:#C89D4C;
-  --gold:#C89D4C;
-  --cream:#F7F1E6;
-  --cream-soft:#FBF7F0;
-  --dark:#2B1A12;
-  --muted:#8A7A6B;
-  --wa:#25D366;
-}
-*{margin:0;padding:0;box-sizing:border-box;}
-html,body{height:100%;}
-body{
-  background:var(--maroon);
-  font-family:"DM Sans",sans-serif;
-  color:var(--dark);
-  overflow:hidden;
-  -webkit-text-size-adjust:100%;
-}
-
-/* ===== FRAME ===== */
-.frame{
-  position:fixed;inset:0;
-  padding:14px;
-}
-.canvas{
-  position:relative;
-  width:100%;height:100%;
-  background:var(--cream);
-  border-radius:42px;
-  overflow:hidden;
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  justify-content:center;
-}
-/* faint texture wash */
-.canvas::before{
-  content:"";
-  position:absolute;inset:0;
-  background:
-    radial-gradient(ellipse 60% 50% at 18% 12%, rgba(200,150,90,0.10), transparent 60%),
-    radial-gradient(ellipse 55% 45% at 85% 88%, rgba(107,15,15,0.06), transparent 60%);
-  pointer-events:none;
-}
-
-/* ===== HERO ===== */
-.hero{
-  position:relative;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  gap:clamp(20px,4vw,56px);
-  width:100%;
-  padding:0 clamp(20px,5vw,72px);
-  transform:translateY(-3vh);
-}
-.hero-word{
-  font-family:"Playfair Display",Georgia,serif;
-  font-weight:700;
-  font-size:clamp(24px,3.1vw,48px);
-  line-height:1.25;
-  color:var(--maroon);
-  letter-spacing:.06em;
-  text-align:right;
-  -webkit-font-smoothing:antialiased;
-  text-rendering:optimizeLegibility;
-  flex:1;
-  max-width:330px;
-  opacity:0;
-  animation:rise .8s ease .15s forwards;
-}
-.hero-mark{
-  position:relative;
-  flex:0 0 auto;
-  width:clamp(220px,34vw,460px);
-  opacity:0;
-  animation:rise .8s ease 0s forwards;
-}
-.hero-tag{
-  position:absolute;
-  top:68%;left:50%;
-  transform:translateX(-50%);
-  margin-top:0;
-  white-space:nowrap;
-  font-size:clamp(11px,1.05vw,14px);
-  font-weight:500;
-  letter-spacing:3px;
-  text-transform:uppercase;
-  color:var(--muted);
-}
-.hero-mark img{
-  width:100%;height:auto;display:block;
-  filter:drop-shadow(0 18px 40px rgba(107,15,15,0.16));
-}
-.hero-label{
-  flex:1;
-  max-width:330px;
-  text-align:left;
-  opacity:0;
-  animation:rise .8s ease .3s forwards;
-}
-.hero-label .pc{
-  font-size:clamp(13px,1.3vw,18px);
-  font-weight:500;
-  letter-spacing:5px;
-  text-transform:uppercase;
-  color:var(--dark);
-}
-.hero-label .est{
-  display:block;
-  margin-top:10px;
-  font-size:clamp(11px,1vw,13px);
-  letter-spacing:1px;
-  text-wrap:balance;
-  color:var(--muted);
-}
-@keyframes rise{
-  from{opacity:0;transform:translateY(18px);}
-  to{opacity:1;transform:translateY(0);}
-}
-
-/* ===== PILL NAV ===== */
-.nav-wrap{
-  position:absolute;
-  left:0;right:0;
-  bottom:clamp(22px,5vh,48px);
-  display:flex;
-  justify-content:center;
-  align-items:center;
-  gap:12px;
-  padding:0 16px;
-  opacity:0;
-  animation:rise .8s ease .45s forwards;
-  z-index:5;
-}
-.pill{
-  display:flex;
-  align-items:center;
-  gap:4px;
-  background:#fff;
-  border-radius:999px;
-  padding:7px;
-  box-shadow:0 10px 32px rgba(43,26,18,0.14);
-}
-.pill a,.pill button{
-  font-family:"DM Sans",sans-serif;
-  font-size:13px;
-  font-weight:500;
-  letter-spacing:1.5px;
-  text-transform:uppercase;
-  color:var(--dark);
-  text-decoration:none;
-  background:none;
-  border:none;
-  cursor:pointer;
-  padding:10px 18px;
-  border-radius:999px;
-  white-space:nowrap;
-  transition:color .2s,background .2s;
-}
-.pill a:hover,.pill button:hover{color:var(--maroon);background:rgba(107,15,15,0.06);}
-.pill .contact-btn{
-  background:var(--maroon);
-  color:#fff;
-}
-.pill .contact-btn:hover{background:var(--maroon-deep);color:#fff;}
-.wa-fab{
-  width:46px;height:46px;
-  border-radius:50%;
-  background:var(--wa);
-  display:flex;align-items:center;justify-content:center;
-  box-shadow:0 10px 32px rgba(43,26,18,0.14);
-  flex:0 0 auto;
-  transition:transform .2s;
-}
-.wa-fab:hover{transform:scale(1.07);}
-.wa-fab svg{width:22px;height:22px;}
-
-/* ===== OVERLAYS ===== */
-.overlay{
-  position:fixed;inset:0;
-  background:rgba(43,26,18,0.45);
-  backdrop-filter:blur(3px);
-  display:flex;
-  align-items:flex-end;
-  justify-content:center;
-  opacity:0;
-  pointer-events:none;
-  transition:opacity .3s ease;
-  z-index:50;
-}
-.overlay.open{opacity:1;pointer-events:auto;}
-.panel{
-  width:min(680px,100%);
-  max-height:84vh;
-  overflow-y:auto;
-  background:var(--cream-soft);
-  border-radius:28px 28px 0 0;
-  padding:40px clamp(24px,6vw,56px) 48px;
-  transform:translateY(40px);
-  transition:transform .35s cubic-bezier(.2,.8,.25,1);
-}
-.overlay.open .panel{transform:translateY(0);}
-.panel-close{
-  position:sticky;
-  top:0;
-  float:right;
-  background:none;border:none;cursor:pointer;
-  font-size:22px;color:var(--muted);
-  padding:4px 8px;
-  line-height:1;
-}
-.panel-close:hover{color:var(--maroon);}
-.panel-eyebrow{
-  font-size:11px;
-  letter-spacing:3px;
-  text-transform:uppercase;
-  color:var(--amber);
-  margin-bottom:10px;
-}
-.panel h2{
-  font-family:"Playfair Display",serif;
-  font-size:clamp(24px,4vw,34px);
-  color:var(--maroon);
-  margin-bottom:6px;
-}
-.panel-divider{
-  width:56px;height:2px;
-  background:var(--amber);
-  margin:14px 0 22px;
-}
-.panel p{
-  font-size:15px;
-  line-height:1.85;
-  margin-bottom:14px;
-}
-.stats{
-  display:flex;
-  gap:14px;
-  margin-top:24px;
-  flex-wrap:wrap;
-}
-.stat{
-  flex:1;
-  min-width:110px;
-  background:#fff;
-  border:1px solid rgba(200,150,90,0.35);
-  border-radius:14px;
-  padding:16px 12px;
-  text-align:center;
-}
-.stat-num{
-  font-family:"Playfair Display",serif;
-  font-size:22px;font-weight:700;
-  color:var(--maroon);
-}
-.stat-label{
-  font-size:10px;
-  letter-spacing:1.5px;
-  text-transform:uppercase;
-  color:var(--muted);
-  margin-top:4px;
-}
-.contact-rows{display:flex;flex-direction:column;gap:14px;margin-top:6px;}
-.contact-card{
-  background:#fff;
-  border:1px solid rgba(200,150,90,0.35);
-  border-radius:14px;
-  padding:16px 20px;
-}
-.contact-card-label{
-  font-size:10px;
-  letter-spacing:2px;
-  text-transform:uppercase;
-  color:var(--amber);
-  margin-bottom:6px;
-}
-.contact-card a{color:var(--maroon);text-decoration:none;font-weight:500;}
-.contact-card a:hover{text-decoration:underline;}
-.contact-card p{margin:0;font-size:14px;line-height:1.7;}
-.wa-cta{
-  display:flex;align-items:center;justify-content:center;gap:10px;
-  background:var(--wa);
-  color:#fff;
-  border-radius:12px;
-  padding:15px;
-  font-size:15px;font-weight:500;
-  text-decoration:none;
-  margin-bottom:20px;
-}
-.wa-cta svg{width:20px;height:20px;flex-shrink:0;}
-
-/* ===== RESPONSIVE ===== */
-@media (max-width:860px){
-  .frame{padding:10px;}
-  .canvas{border-radius:30px;}
-  .hero{
-    flex-direction:column;
-    gap:18px;
-    transform:translateY(-4vh);
-  }
-  .hero-word{text-align:center;max-width:none;font-size:clamp(24px,7vw,36px);}
-  .hero-mark{width:clamp(190px,56vw,300px);}
-  .hero-tag{position:static;transform:none;margin-top:-26%;text-align:center;white-space:nowrap;font-size:9.5px;letter-spacing:1.2px;margin-left:-70px;margin-right:-70px;}
-  .hero-label{text-align:center;max-width:none;}
-  .hero-label .pc{letter-spacing:4px;}
-  .nav-wrap{bottom:18px;}
-  .pill{padding:5px;overflow-x:auto;max-width:calc(100vw - 90px);}
-  .pill a,.pill button{padding:9px 12px;font-size:11px;letter-spacing:1px;}
-  .wa-fab{width:42px;height:42px;}
-}
-@media (prefers-reduced-motion:reduce){
-  .hero-word,.hero-mark,.hero-label,.nav-wrap{animation:none;opacity:1;}
-  .overlay,.panel{transition:none;}
-}
-
-/* ===== HERO: stacked lockup (mark, wordmark, tagline) — Nov 2026 ===== */
-.hero{flex-direction:column;gap:0;transform:translateY(-4vh);}
-.hero-mark{--w:clamp(340px,38vw,540px);position:static;width:var(--w);margin-top:calc(var(--w)*-0.268);margin-bottom:calc(var(--w)*-0.354);}
-.hero-word{flex:none;max-width:none;text-align:center;font-size:clamp(26px,3.4vw,50px);letter-spacing:.08em;line-height:1.1;margin-top:clamp(18px,3vh,30px);white-space:nowrap;}
-.hero-tag{position:static;transform:none;margin:clamp(10px,1.6vh,16px) 0 0;white-space:nowrap;font-size:clamp(10px,1.05vw,14px);font-weight:500;letter-spacing:.26em;text-transform:uppercase;color:#A8823E;opacity:0;animation:rise .8s ease .3s forwards;}
-@media (max-width:860px){
-  .hero-mark{--w:min(88vw,400px);}
-  .hero-word{font-size:clamp(24px,7.4vw,34px);}
-  .hero-tag{font-size:9.5px;letter-spacing:.14em;margin-left:0;margin-right:0;}
-}
-@media (prefers-reduced-motion:reduce){.hero-tag{animation:none;opacity:1;}}
-
-/* ===== CONTACT: two buttons + one card — Nov 2026 ===== */
-.c3-btns{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px;}
-.c3-btn{display:flex;align-items:center;justify-content:center;gap:10px;border-radius:12px;padding:14px 10px;color:#fff;text-decoration:none;font-family:"DM Sans",sans-serif;font-size:15px;font-weight:500;}
-.c3-btn svg{width:20px;height:20px;flex-shrink:0;}
-.c3-btn span{display:block;text-align:left;line-height:1.3;}
-.c3-btn small{display:block;font-size:11.5px;font-weight:400;opacity:.92;white-space:nowrap;}
-.c3-wa{background:var(--wa);}
-.c3-call{background:var(--maroon);}
-.c3-card{background:#fff;border:1px solid rgba(200,150,90,0.35);border-radius:14px;padding:6px 20px;}
-.c3-row{display:flex;gap:16px;align-items:flex-start;padding:14px 0;border-bottom:1px solid rgba(200,150,90,.25);font-size:14px;line-height:1.6;color:var(--dark);}
-.c3-row:last-child{border-bottom:none;}
-.c3-row .ci{width:20px;height:20px;flex:0 0 20px;color:var(--amber);margin-top:2px;}
-.c3-row a{color:var(--maroon);text-decoration:none;font-weight:500;}
-.c3-other{margin:16px 2px 0;font-size:12px;color:var(--muted);line-height:1.7;}
-.c3-other a{color:inherit;text-decoration:none;}
+  :root{ --maroon:#6B0F0F; --ink:#4A423A; --cream:#F7F1E6; --line:#E4D9C6; }
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;
+       background:var(--cream);color:var(--ink);font-family:"DM Sans",system-ui,sans-serif;padding:24px}
+  .card{max-width:420px;width:100%}
+  header{text-align:center;padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:22px}
+  h1{font-family:"Playfair Display",Georgia,serif;color:var(--maroon);font-size:30px;
+     letter-spacing:.06em;margin:0 0 6px}
+  .tag{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--maroon);
+       font-weight:700;margin:0}
+  dl{margin:0}
+  dt{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--maroon);
+     font-weight:700;margin:0 0 4px}
+  dd{margin:0 0 20px;font-size:17px;line-height:1.5}
+  dd:last-child{margin-bottom:0}
+  .num{letter-spacing:.04em;font-variant-numeric:tabular-nums}
 </style>
 </head>
 <body>
+  <div class="card">
+    <header>
+      <h1>VISHRAM SPICES</h1>
+      <p class="tag">Manufacturer Details</p>
+    </header>
+    <dl>
+      <dt>Manufactured by</dt>
+      <dd>Milan Masala Mills</dd>
 
-<div class="frame">
-  <div class="canvas">
+      <dt>Manufacturing Address</dt>
+      <dd>83, Jail Road (South),<br>Mumbai – 400009, Maharashtra, India</dd>
 
-    <div class="hero">
-      <div class="hero-mark"><img src="vs-logo.svg" alt="Vishram Spices VS monogram" width="900" height="900" fetchpriority="high"></div>
-      <h1 class="hero-word">VISHRAM SPICES</h1>
-      <p class="hero-tag">Supplying professional kitchens since 1972</p>
-    </div>
+      <dt>FSSAI Licence Number</dt>
+      <dd class="num">11519001000237</dd>
 
-    <div class="nav-wrap">
-      <nav class="pill" aria-label="Main">
-        <a href="index.html">Home</a>
-        <button onclick="openPanel('about')">About</button>
-        <a href="catalogue.html">Product Catalogue</a>
-        <button class="contact-btn" onclick="openPanel('contact')">Contact +</button>
-      </nav>
-      <a class="wa-fab" href="https://wa.me/919819381088" target="_blank" rel="noopener" aria-label="WhatsApp">
-        <svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-      </a>
-    </div>
-
+      <dt>Marketed by</dt>
+      <dd>Vishram Spices (India) Pvt. Ltd.</dd>
+    </dl>
   </div>
-</div>
-
-<!-- ABOUT OVERLAY -->
-<div class="overlay" id="overlay-about" onclick="bgClose(event,'about')">
-  <div class="panel" role="dialog" aria-modal="true" aria-labelledby="about-title">
-    <button class="panel-close" onclick="closePanel('about')" aria-label="Close">&#10005;</button>
-    <div class="panel-eyebrow">Our Story</div>
-    <h2 id="about-title">Three Generations of Trust</h2>
-    <div class="panel-divider"></div>
-    <p>Vishram Spices (India) Pvt. Ltd. has been supplying professional kitchens since 1972. What began as a spice trading business in Darukhana, Mumbai has grown over three generations into a complete kitchen supplier for hotels, restaurants, and catering establishments across Maharashtra.</p>
-    <p>With 300+ products across 16 categories, spanning spices, masalas, dry fruits, oils, grains, sauces, and housekeeping essentials, we are the single source for everything a professional kitchen needs. Our Vishram brand products are packed to order, ensuring freshness on every delivery.</p>
-    <div class="stats">
-      <div class="stat"><div class="stat-num">300+</div><div class="stat-label">Products</div></div>
-      <div class="stat"><div class="stat-num">16</div><div class="stat-label">Categories</div></div>
-      <div class="stat"><div class="stat-num">50+</div><div class="stat-label">Years</div></div>
-    </div>
-  </div>
-</div>
-
-<!-- CONTACT OVERLAY -->
-<div class="overlay" id="overlay-contact" onclick="bgClose(event,'contact')">
-  <div class="panel" role="dialog" aria-modal="true" aria-labelledby="contact-title">
-    <button class="panel-close" onclick="closePanel('contact')" aria-label="Close">&#10005;</button>
-    <div class="panel-eyebrow">Get in Touch</div>
-    <h2 id="contact-title">Contact Us</h2>
-    <div class="panel-divider"></div>
-    <div class="c3-btns">
-      <a class="c3-btn c3-wa" href="https://wa.me/919819381088" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg><span>WhatsApp<small>+91 98193 81088</small></span></a>
-      <a class="c3-btn c3-call" href="tel:+912220830447"><svg class="ci" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>Call<small>(022) 2083 0447</small></span></a>
-    </div>
-    <div class="c3-card">
-      <div class="c3-row"><svg class="ci" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><a href="mailto:sales@vishramspices.com">sales@vishramspices.com</a></div></div>
-      <div class="c3-row"><svg class="ci" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div>Devidayal Mill Compound, Gupta Mills Estate,<br>Darukhana, Reay Road, Mumbai 400 010</div></div>
-    </div>
-    <p class="c3-other">Other office lines: <a href="tel:+912220830407">(022) 2083 0407</a> &middot; <a href="tel:+912220831113">2083 1113</a> &middot; <a href="tel:+912220830242">2083 0242</a></p>
-  </div>
-</div>
-
-<script>
-function openPanel(name){
-  document.getElementById('overlay-'+name).classList.add('open');
-  document.body.style.overflow='hidden';
-}
-function closePanel(name){
-  document.getElementById('overlay-'+name).classList.remove('open');
-  document.body.style.overflow='';
-}
-function bgClose(e,name){
-  if(e.target===e.currentTarget) closePanel(name);
-}
-document.addEventListener('keydown',function(e){
-  if(e.key==='Escape'){closePanel('about');closePanel('contact');}
-});
-</script>
 </body>
 </html>
